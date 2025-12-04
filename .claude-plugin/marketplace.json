@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "debug-mode",
-      "source": ".",
+      "source": "./",
       "description": "Autonomous debugging workflow mirroring Cursor IDE's debug mode"
     }
   ]
