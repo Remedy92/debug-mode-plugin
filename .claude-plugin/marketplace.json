@@ -1,0 +1,14 @@
+{
+  "name": "debug-mode-marketplace",
+  "description": "Cursor-style debug mode for Claude Code",
+  "owner": {
+    "name": "Lucas Van Houtven"
+  },
+  "plugins": [
+    {
+      "name": "debug-mode",
+      "source": ".",
+      "description": "Autonomous debugging workflow mirroring Cursor IDE's debug mode"
+    }
+  ]
+}
